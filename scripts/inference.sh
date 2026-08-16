@@ -1,0 +1,1 @@
+python scripts/inference.py --model_path checkpoints/CoReD_20260501.pth --dataroot ./data/progan

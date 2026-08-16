@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+ENV/
+
+# 训练输出 / 检查点
+checkpoints/
+logs/
+*.log
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# 数据集 / 模型权重（通常从外部下载）
+data/
+clip-vit-large-patch14/
+
+# IDE / 编辑器
+.idea/
+.vscode/
+*.swp
+*.swo
+
